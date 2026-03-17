@@ -1,20 +1,21 @@
-# Password Generator - Security & String Manipulation
+# 🔐 SecurePass Generator - JavaScript Logic & Security
 
-Una herramienta interactiva diseñada para generar contraseñas seguras y personalizadas, enfocada en la robustez algorítmica y la experiencia de usuario en **Vanilla JavaScript**.
+Una herramienta profesional para la generación de contraseñas seguras, desarrollada con **Vanilla JavaScript**. Este proyecto se enfoca en la manipulación de strings y la aleatoriedad algorítmica para garantizar la seguridad del usuario.
 
-## Características principales
-* **Personalización Total:** Permite elegir la longitud de la contraseña y el tipo de caracteres (mayúsculas, minúsculas, números y símbolos).
-* **Algoritmo de Aleatoriedad:** Implementación de lógica para asegurar que la contraseña sea impredecible y cumpla con estándares de seguridad.
-* **Copiado al Portapapeles:** Funcionalidad integrada para copiar la contraseña generada con un solo clic mediante la Clipboard API.
+## Características Técnicas
+* **Algoritmo de Aleatoriedad:** Implementación de lógica para combinar diversos conjuntos de caracteres (mayúsculas, minúsculas, números y símbolos).
+* **Personalización Dinámica:** Permite al usuario definir la longitud y la complejidad de la clave en tiempo real.
+* **Clipboard API:** Funcionalidad integrada para copiar la contraseña generada al portapapeles con un solo clic.
+* **UI/UX Intuitiva:** Interfaz limpia con feedback visual inmediato al generar nuevas claves.
 
-## Tecnologías utilizadas
-* **JavaScript (ES6+):** Uso de métodos de strings y ciclos complejos para la construcción dinámica de la clave.
-* **HTML5 & CSS3:** Interfaz moderna con controles deslizantes (sliders) y validaciones visuales.
-* **DOM Events:** Manejo de eventos en tiempo real para actualizar la fuerza de la contraseña.
+## Herramientas Aplicadas
+* **String Manipulation:** Uso avanzado de métodos de cadenas y arreglos para la mezcla de caracteres.
+* **Math Logic:** Aplicación de `Math.random()` y `Math.floor()` para asegurar una distribución equitativa de caracteres.
+* **Manejo de Eventos:** Control de inputs y botones para una respuesta instantánea.
 
-## Desafíos Técnicos
-* Combinación dinámica de múltiples conjuntos de caracteres según las preferencias del usuario.
-* Asegurar una distribución equitativa de caracteres para evitar patrones predecibles.
+## Desafíos de Ingeniería
+* **Garantía de Complejidad:** Asegurar que la contraseña siempre incluya al menos un carácter de cada categoría seleccionada por el usuario.
+* **Seguridad Visual:** Implementación de una interfaz clara que evita confusiones entre caracteres similares (como 'l' minúscula y 'I' mayúscula).
 
 ## Demo en vivo
-(https://hugohrc21.github.io/Curso-JavaScript/Password%20Generator/)
+(https://hugohrc21.github.io/SecurePass-Generator/)
